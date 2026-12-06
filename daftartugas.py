@@ -43,7 +43,7 @@ def main():
         print("3. Tandai tugas selesai")
         print("4. Keluar")
 
-        pilihan = input("Pilih menu (1-4): ").strip()
+        pilihan = input("Pilih menu (1 sampai 4): ").strip()
 
         if pilihan == "1":
             tambah_tugas()
